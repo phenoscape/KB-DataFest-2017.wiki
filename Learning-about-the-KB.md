@@ -25,7 +25,7 @@
 
     - Boettiger C, Chamberlain S, Vos R, Lapp H. **RNeXML: a package for reading and writing richly annotated phylogenetic, character and trait data in R**. Methods Ecol Evol. 2016;7: 352–357. [doi:10.1111/2041-210X.12469](http://dx.doi.org/10.1111/2041-210X.12469)
 
-      _A description of the R package RNeXML does the heavy lifting of parsing NeXML in R to make it easy to consume for R users. Unfortunately there currently aren't comparable packages/libraries in other languages._
+      _A description of how the R package RNeXML does the heavy lifting of parsing NeXML in R to make it easy to consume for R users. Unfortunately there currently aren't comparable packages/libraries in other languages._
 
 ### Diagrams and schematics:
 
