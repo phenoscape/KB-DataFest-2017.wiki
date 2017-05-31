@@ -1,11 +1,34 @@
 ## Resources for learning about the Phenoscape KB
 
 ### Papers (preprints or published):
+
 * Balhoff JP, Phenoscape Project Team. **The Phenoscape Knowledgebase: tools and APIs for computing across phenotypes from evolutionary diversity and model organisms**. bioRxiv. 2016. p. 071951. [doi:10.1101/071951](http://doi.org/10.1101/071951)
 
   _A short read (2 pages) that gives an overview of the data sources and ontologies going into building the KB, the tools and steps involved in building, and the web-service interfaces._
 
+### APIs
+
+* Documentation of the web-service (REST) API by focus entity (or topic): <http://docs.phenoscapekb.apiary.io/>
+
+  _Note that documentation of the API is incomplete. This API is also what the [Phenoscape KB online UI](http://kb.phenoscape.org) uses for data access, and therefore data that appears on the web UI but for which there appears to be no API method is possibly from an API method not yet documented._
+
+* Examples for API clients other than the Phenoscape KB UI:
+    - [RPhenoscape](https://github.com/phenoscape/rphenoscape) (see also [talk from 2016 Evolution Meetings](https://www.slideshare.net/hlapp/rphenoscape-connecting-the-semantics-of-evolutionary-morphology-to-comparative-phylogenetics))
+
+### Data formats
+
+* Most API methods return data in **JSON** format. _Some also can do CSV. @balhoff to fill in._
+* API methods that return a data matrix return data in **NeXML** format. The following papers may be useful in this regard:
+    - Vos RA, Balhoff JP, Caravas JA, Holder MT, Lapp H, Maddison WP, et al. **NeXML: rich, extensible, and verifiable representation of comparative data and metadata**. Syst Biol. 2012;61: 675–689. [doi:10.1093/sysbio/sys025](http://dx.doi.org/10.1093/sysbio/sys025)
+
+      _A description of the NeXML format as an exchange standard for comparative evolutionary analysis._
+
+    - Boettiger C, Chamberlain S, Vos R, Lapp H. **RNeXML: a package for reading and writing richly annotated phylogenetic, character and trait data in R**. Methods Ecol Evol. 2016;7: 352–357. [doi:10.1111/2041-210X.12469](http://dx.doi.org/10.1111/2041-210X.12469)
+
+      _A description of the R package RNeXML does the heavy lifting of parsing NeXML in R to make it easy to consume for R users. Unfortunately there currently aren't comparable packages/libraries in other languages._
+
 ### Diagrams and schematics:
+
 * Schematic diagram of the data flow into and out of the KB (Figure 1 in Balhoff _et al_, 2016), which is from the Phenoscape Wiki page on the KB build process:
 
     [![Phenoscape build process](https://wiki.phenoscape.org/wg/phenoscape/images/8/8c/PhenoscapeKB-build-process.png)](https://wiki.phenoscape.org/wiki/KB_build_process)
