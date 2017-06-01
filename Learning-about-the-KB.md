@@ -27,6 +27,13 @@
 
       _A description of how the R package RNeXML does the heavy lifting of parsing NeXML in R to make it easy to consume for R users. Unfortunately there currently aren't comparable packages/libraries in other languages._
 
+### Data content
+
+* The Phenoscape KB UI includes an experimental [data content visualization interface](http://kb.phenoscape.org/#/visualization) that allows interactively exploring how the data content distributes along certain axes (right now these axes are taxonomy and anatomy). Examples as static images (top: data content across groups within otophysi; bottom: data content across parts of the neurocranium):
+
+    [![KB data content across orders within otophysi](https://www.dropbox.com/s/19s1mvny7ccma5z/Screenshot%202017-06-01%2014.23.16.png?raw=1)](http://kb.phenoscape.org/#/visualization)
+    [![KB data content across parts of the neurocranium](https://www.dropbox.com/s/r5wu2zi9yd4jo6r/Screenshot%202017-06-01%2014.24.14.png?raw=1)](http://kb.phenoscape.org/#/visualization)
+  
 ### Diagrams and schematics:
 
 * Schematic diagram of the data flow into and out of the KB (Figure 1 in Balhoff _et al_, 2016), which is from the Phenoscape Wiki page on the KB build process:
