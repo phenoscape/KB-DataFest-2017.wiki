@@ -17,7 +17,10 @@
 
 ### Data formats
 
-* Most API methods return data in **JSON** format. The structure of the returned data for each of the services is documented in the REST API documentation at <http://docs.phenoscapekb.apiary.io/>. Typically, the identifier for a data item is returned as an IRI in the value of the `@id` property. Services that return lists of results place the list inside a top-level `results` property. Services that support paging of results will return the total items available (instead of returning results) when the `total=true` parameter is included. These results will return a single integer as the value of the `total` property.  _Some also can do CSV. @balhoff to fill in._
+* Most API methods return data in **JSON** format. The structure of the returned data for each of the services is documented in the REST API documentation at <http://docs.phenoscapekb.apiary.io/>. Typically, the identifier for a data item is returned as an IRI in the value of the `@id` property. Services that return lists of results place the list inside a top-level `results` property. Services that support paging of results will return the total items available (instead of returning results) when the `total=true` parameter is included. These results will return a single integer as the value of the `total` property. 
+
+  Several services support returning TSV via content-negotiation (documented in the response section of the API documentation). TSV can be obtained by requesting the `text/plain` content type. If JSON is desired, an `application/json` content type should always be requested in the Accept header, since additional return formats may be added in the future.
+
 * API methods that return a data matrix return data in **NeXML** format. The following papers may be useful in this regard:
     - Vos RA, Balhoff JP, Caravas JA, Holder MT, Lapp H, Maddison WP, et al. **NeXML: rich, extensible, and verifiable representation of comparative data and metadata**. Syst Biol. 2012;61: 675–689. [doi:10.1093/sysbio/sys025](http://dx.doi.org/10.1093/sysbio/sys025)
 
