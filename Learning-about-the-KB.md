@@ -43,6 +43,6 @@
 
     [![Phenoscape build process](https://wiki.phenoscape.org/wg/phenoscape/images/8/8c/PhenoscapeKB-build-process.png)](https://wiki.phenoscape.org/wiki/KB_build_process)
 
-* Schematic of the triple model in which data are represented in the KB:
+* Schematic of the triple model in which data are represented in the KB ([high-res version](https://wiki.phenoscape.org/wg/phenoscape/images/1/18/PhenoscapeKB-RDF-model.png)):
 
     [![Triple model of the data in the KB](https://wiki.phenoscape.org/wg/phenoscape/images/1/18/PhenoscapeKB-RDF-model.png)](https://wiki.phenoscape.org/wiki/KB_build_process#RDF_data_model)
