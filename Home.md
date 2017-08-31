@@ -1,3 +1,3 @@
-## Phenoscape KB Data Access and Interoperability Codefest 2017
+## Computable evolutionary phenotype knowledge: a hands-on workshop
 
 ### Resources
