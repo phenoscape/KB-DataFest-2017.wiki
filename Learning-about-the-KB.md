@@ -8,9 +8,10 @@
 
 ### APIs
 
-* Documentation of the web-service (REST) API by focus entity (or topic): <http://docs.phenoscapekb.apiary.io/>
+* Most current and complete documentation of the KB web-service API: <https://app.swaggerhub.com/apis/balhoff/phenoscape-kb-services/1.0.0>
+  * The documentation was created from scratch in June 2017, and has not been fully reviewed yet for comprehensiveness and correctness. Until full review is completed, it may be useful to also consult the preceding [Apiary-based API documentation](http://docs.phenoscapekb.apiary.io/).
 
-  _Note that documentation of the API is incomplete. This API is also what the [Phenoscape KB online UI](http://kb.phenoscape.org) uses for data access, and therefore data that appears on the web UI but for which there appears to be no API method is possibly from an API method not yet documented._
+  _Note that this API is also what the [Phenoscape KB online UI](http://kb.phenoscape.org) uses for data access. Therefore, data that appears on the web UI but for which there appears to be no documented API method is likely from an API method not yet documented._
 
 * Examples for API clients other than the Phenoscape KB UI:
     - [RPhenoscape](https://github.com/phenoscape/rphenoscape) (see also [talk from 2016 Evolution Meetings](https://www.slideshare.net/hlapp/rphenoscape-connecting-the-semantics-of-evolutionary-morphology-to-comparative-phylogenetics))
