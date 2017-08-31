@@ -6,6 +6,14 @@
 
   _A short read (2 pages) that gives an overview of the data sources and ontologies going into building the KB, the tools and steps involved in building, and the web-service interfaces._
 
+* Dececchi TA, Balhoff JP, Lapp H, Mabee PM. **Toward Synthesizing Our Knowledge of Morphology: Using Ontologies and Machine Reasoning to Extract Presence/Absence Evolutionary Phenotypes across Studies.** Syst Biol. 2015;64: 936–952. [doi:10.1093/sysbio/syv031](http://doi.org/10.1093/sysbio/syv031)
+
+  _Paper describing how the KB uses machine reasoning to synthesize presence/absence characters that are implied but not expressly stated by published phenotype descriptions._
+
+* Manda P, Balhoff JP, Lapp H, Mabee P, Vision TJ. **Using the phenoscape knowledgebase to relate genetic perturbations to phenotypic evolution.** Genesis. 2015;53: 561–571. [doi:10.1002/dvg.22878](http://doi.org/10.1002/dvg.22878)
+
+  _Paper describing how algorithms for calculating semantic similarity and significance allow obtaining taxa with evolutionary phenotype transitions semantically similar to the phenotypes of a gene when mutated or knocked out._
+
 ### APIs
 
 * Most current and complete documentation of the KB web-service API: <https://app.swaggerhub.com/apis/balhoff/phenoscape-kb-services/1.0.0>
