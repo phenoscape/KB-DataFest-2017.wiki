@@ -17,7 +17,6 @@
 ### APIs
 
 * Most current and complete documentation of the KB web-service API: <http://kb.phenoscape.org/apidocs/>
-  * The documentation was created from scratch in June 2017, and has not been fully reviewed yet for completeness and correctness. Until full review is completed, it may be useful to also consult the preceding [Apiary-based API documentation](http://docs.phenoscapekb.apiary.io/).
 
   _Note that this API is also what the [Phenoscape KB online UI](http://kb.phenoscape.org) uses for data access. Therefore, data that appears on the web UI but for which there appears to be no documented API method is likely from an API method not yet documented._
 
