@@ -6,11 +6,11 @@ Annika Smith | Florida Museum of Natural History, University of Florida
 Austin Meier | Oregon State University
 Ben Redelings | Duke University
 Claus Weiland | Senckenberg Nature Research Institute
-Emily Jane McTavish | UC Merced
+**Emily Jane McTavish** | UC Merced
 Ethan Smith | Biomimicry Institute
 Gaurav Vaidya | University of Colorado Boulder; Florida Museum of Natural History
 Guanyang Zhang | Florida Museum of Natural History / University of Florida
-Hilmar Lapp | Duke University
+**Hilmar Lapp** | Duke University
 István Mikó | Pennsylvania State University
 Jim Balhoff | RENCI
 Josef Uyeda | Virginia Tech
@@ -20,13 +20,15 @@ Lorena Endara | Department of Biology - University of Florida
 Marjan Sadeghi | Florida State University
 Mark Holder | Univ. Kansas
 Martha Kandziora | UC Merced - School of Natural Science
-Matt Collins | U. Florida, Gainesville
+**Matt Collins** | U. Florida, Gainesville
 Matt Yoder | University of Illinois, INHS
 Pasan Fernando | Department of Biology, University of South Dakota
 Rebecca Tarvin | University of Texas at Austin
-Scott Chamberlain | rOpenSci
+**Scott Chamberlain** | rOpenSci
 Sergei Tarasov | National Institute for Mathematical and Biological Synthesis (NIMBioS), University of Tennessee, Knoxville 
 Shameer Khader | Northwell Health
 Todd Vision | UNC Chapel Hill
 Wasila Dahdul | U. South Dakota
 Zhiliang Hu | Iowa State University
+
+Organizers are in **bold**. Melissa Haendel (OHSU) is a co-organizer, but unable to attend in person. 
