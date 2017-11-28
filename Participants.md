@@ -24,7 +24,7 @@
 | Matt Yoder | University of Illinois, INHS
 | Pasan Fernando | Department of Biology, University of South Dakota
 | Rebecca Tarvin | University of Texas at Austin
-| **Scott Chamberlain** | rOpenSci
+| [**Scott Chamberlain**](https://scottchamberlain.info) [![ORCID](https://orcid.org/sites/default/files/images/orcid_24x24.png)](https://orcid.org/0000-0003-1444-9135) | [rOpenSci](https://ropensci.org/) | R software, web APIs
 | Sergei Tarasov | National Institute for Mathematical and Biological Synthesis (NIMBioS), University of Tennessee, Knoxville 
 | Shameer Khader | Northwell Health
 | Todd Vision | UNC Chapel Hill
