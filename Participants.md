@@ -9,7 +9,7 @@
 | [**Emily Jane McTavish**](https://mctavishlab.github.io/) [![ORCID](https://orcid.org/sites/default/files/images/orcid_24x24.png)](https://orcid.org/0000-0001-9766-5727)| UC Merced | phylogenetics using genomic data, automated phylogenetic updating, [Open Tree of Life](https://tree.opentreeoflife.org)
 | Ethan Smith | Biomimicry Institute
 | Gaurav Vaidya | University of Colorado Boulder; Florida Museum of Natural History
-| [**Guanyang Zhang**](https://somanyinsects.org) [![ORCID](https://orcid.org/sites/default/files/images/orcid_24x24.png)](https://orcid.org/0000-0003-4389-4270)| Florida Museum of Natural History, University of Florida | Phyloreferencing, insect systematics, bacterial endosymbionts, comparative biology
+| [**Guanyang Zhang**](http://www.somanyinsects.org/) [![ORCID](https://orcid.org/sites/default/files/images/orcid_24x24.png)](https://orcid.org/0000-0003-4389-4270)| Florida Museum of Natural History, University of Florida | Phyloreferencing, insect systematics, bacterial endosymbionts, comparative biology
 | [**Hilmar Lapp**](https://lappland.io/pages/about) [![ORCID](https://orcid.org/sites/default/files/images/orcid_24x24.png)](https://orcid.org/0000-0001-9107-0714) | Duke University | [Phenoscape](http://phenoscape.org), computable semantics for analysis of trait evolution ([SCATE](http://scate.phenoscape.org)), APIs, [RPhenoscape](https://github.com/phenoscape/rphenoscape), [Phyloreferencing](http://phyloref.org), machine reasoning
 | István Mikó | Pennsylvania State University
 | Jim Balhoff | RENCI
