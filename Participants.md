@@ -6,7 +6,7 @@
 | Austin Meier | Oregon State University
 | Ben Redelings | Duke University
 | Claus Weiland | Senckenberg Nature Research Institute
-| [**Emily Jane McTavish**](https://mctavishlab.github.io/) [![ORCID](https://orcid.org/sites/default/files/images/orcid_24x24.png)](https://orcid.org/0000-0001-9766-5727)| UC Merced | [Open Tree of Life](tree.opentreeoflife.org), genomics
+| [**Emily Jane McTavish**](https://mctavishlab.github.io/) [![ORCID](https://orcid.org/sites/default/files/images/orcid_24x24.png)](https://orcid.org/0000-0001-9766-5727)| UC Merced | phylogenetics using genomic data, automated phylogenetic updating, [Open Tree of Life](https://tree.opentreeoflife.org)
 | Ethan Smith | Biomimicry Institute
 | Gaurav Vaidya | University of Colorado Boulder; Florida Museum of Natural History
 | Guanyang Zhang | Florida Museum of Natural History / University of Florida
