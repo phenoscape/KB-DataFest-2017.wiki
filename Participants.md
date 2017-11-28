@@ -19,7 +19,7 @@
 | Lorena Endara | Department of Biology - University of Florida
 | Marjan Sadeghi | Florida State University
 | Mark Holder | Univ. Kansas
-| Martha Kandziora  [![ORCID](https://orcid.org/sites/default/files/images/orcid_24x24.png)](0000-0002-1197-6207) | UC Merced - School of Natural Science | historical biogeogrpahy, using public databases for evolutionary research |
+| Martha Kandziora  [![ORCID](https://orcid.org/sites/default/files/images/orcid_24x24.png)](0000-0002-1197-6207) | UC Merced - School of Natural Science | historical biogeography, phylogenetics, using public databases for evolutionary research |
 | **Matt Collins** | U. Florida, Gainesville
 | Matt Yoder | University of Illinois, INHS
 | Pasan Fernando | Department of Biology, University of South Dakota
