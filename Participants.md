@@ -15,7 +15,7 @@
 | Jim Balhoff | RENCI
 | Josef Uyeda | Virginia Tech
 | Julie Baker Phillips | Cumberland University
-| Laurel Cooper |[![ORCID](https://orcid.org/sites/default/files/images/orcid_24x24.png)](https://orcid.org/0000-0002-6379-8932)|| Oregon State University
+| Laurel Cooper [![ORCID](https://orcid.org/sites/default/files/images/orcid_24x24.png)](https://orcid.org/0000-0002-6379-8932)| Oregon State University
 | Lorena Endara | Department of Biology - University of Florida
 | Marjan Sadeghi | Florida State University
 | Mark Holder | Univ. Kansas
