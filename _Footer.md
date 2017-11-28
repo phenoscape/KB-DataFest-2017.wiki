@@ -1,0 +1,1 @@
+Sponsored by Phenoscape, a project funded by NSF grants [DBI-1062404](https://nsf.gov/awardsearch/showAward?AWD_ID=1062404) and [DBI-1062542](https://nsf.gov/awardsearch/showAward?AWD_ID=1062542). Phenoscape was incubated and supported by the National Evolutionary Synthesis Center (NESCent), NSF [EF-0905606](https://nsf.gov/awardsearch/showAward?AWD_ID=0905606).
