@@ -30,6 +30,6 @@
 | Todd Vision | UNC Chapel Hill
 | Wasila Dahdul | U. South Dakota
 | Zhiliang Hu | Iowa State University
-| [**Rebecca Tarvin**](https://www.rebeccatarvin.com) [![ORCID](https://orcid.org/sites/default/files/images/orcid_24x24.png)](https://orcid.org/0000-0001-5387-7250) | University of Texas at Austin | evolutionary biology, scicomm, biocomputing
+| [Rebecca Tarvin](https://www.rebeccatarvin.com) [![ORCID](https://orcid.org/sites/default/files/images/orcid_24x24.png)](https://orcid.org/0000-0001-5387-7250) | University of Texas at Austin | evolutionary biology, scicomm, biocomputing
 
 Organizers are in **bold**. [**Melissa Haendel**](http://www.ohsu.edu/xd/education/library/about/staff-directory/melissa-haendel.cfm) [![ORCID](https://orcid.org/sites/default/files/images/orcid_16x16.png)](https://orcid.org/0000-0001-9114-8737) (OHSU) is a co-organizer, but unable to attend in person. 
