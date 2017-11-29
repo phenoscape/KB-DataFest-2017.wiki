@@ -20,7 +20,7 @@
 | Marjan Sadeghi | Florida State University
 | Mark Holder | Univ. Kansas
 | Martha Kandziora  [![ORCID](https://orcid.org/sites/default/files/images/orcid_24x24.png)](0000-0002-1197-6207) | UC Merced - School of Natural Science | historical biogeography, phylogenetics, using public databases for evolutionary research |
-| **Matt Collins** | U. Florida & iDigBio, Gainesville | computing infrastructure like Spark, data mining of large datasets, workforce development |
+| [**Matt Collins**](https://www.acis.ufl.edu/people/mjcollin) | U. Florida & iDigBio, Gainesville | computing infrastructure like Spark, data mining of large datasets, workforce development |
 | Matt Yoder | University of Illinois, INHS
 | Pasan Fernando | Department of Biology, University of South Dakota
 | Rebecca Tarvin | University of Texas at Austin
