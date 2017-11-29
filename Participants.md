@@ -16,7 +16,7 @@
 | Josef Uyeda | Virginia Tech
 | Julie Baker Phillips | Cumberland University
 | Laurel Cooper [![ORCID](https://orcid.org/sites/default/files/images/orcid_24x24.png)](https://orcid.org/0000-0002-6379-8932)| Oregon State University| [Planteome Project](http://planteome.org/), plant ontologies, phenotypes, traits, morphology, data standards
-| [**Lorena Endara**] (http://www.lorenaendara.net) [![ORCID](https://orcid.org/sites/default/files/images/orcid_24x24.png)]https://orcid.org/0000-0003-2834-7412| Department of Biology - University of Florida 
+| [Lorena Endara](http://www.lorenaendara.net) [![ORCID](https://orcid.org/sites/default/files/images/orcid_24x24.png)]https://orcid.org/0000-0003-2834-7412| Department of Biology - University of Florida 
 | Marjan Sadeghi | Florida State University
 | Mark Holder | Univ. Kansas
 | Martha Kandziora  [![ORCID](https://orcid.org/sites/default/files/images/orcid_24x24.png)](0000-0002-1197-6207) | UC Merced - School of Natural Science | historical biogeography, phylogenetics, using public databases for evolutionary research |
