@@ -1,7 +1,7 @@
 
 | Name | Institution |Interests & Skills |
 |------|-------------|-------------------|
-| Anne Thessen | Ronin Institute for Independent Scholarship
+| [**Anne Thessen**](https://profiles.impactstory.org/u/0000-0002-2908-3327) [![ORCID](https://orcid.org/sites/default/files/images/orcid_24x24.png)](https://orcid.org/0000-0002-2908-3327) | Ronin Institute for Independent Scholarship
 | Annika Smith | Florida Museum of Natural History, University of Florida
 | Austin Meier | Oregon State University
 | Ben Redelings | Duke University
