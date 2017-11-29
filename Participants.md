@@ -25,7 +25,7 @@
 | Pasan Fernando | Department of Biology, University of South Dakota
 | Rebecca Tarvin | University of Texas at Austin
 | [**Scott Chamberlain**](https://scottchamberlain.info) [![ORCID](https://orcid.org/sites/default/files/images/orcid_24x24.png)](https://orcid.org/0000-0003-1444-9135) | [rOpenSci](https://ropensci.org/) | software (esp. R, Python, Ruby), web APIs
-| Sergei Tarasov | National Institute for Mathematical and Biological Synthesis (NIMBioS), University of Tennessee, Knoxville 
+| [Sergei Tarasov](http://sergxf.wixsite.com/dungbeetles) [![ORCID](https://orcid.org/sites/default/files/images/orcid_24x24.png)](https://orcid.org/0000-0001-5237-2330) | National Institute for Mathematical and Biological Synthesis (NIMBioS), Univ. of Tennessee
 | Shameer Khader | Northwell Health
 | Todd Vision | UNC Chapel Hill
 | Wasila Dahdul | U. South Dakota
