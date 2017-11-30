@@ -1,7 +1,7 @@
 
 | Name | Institution |Interests & Skills |
 |------|-------------|-------------------|
-| [**Anne Thessen**](https://profiles.impactstory.org/u/0000-0002-2908-3327) [![ORCID](https://orcid.org/sites/default/files/images/orcid_24x24.png)](https://orcid.org/0000-0002-2908-3327) | Ronin Institute for Independent Scholarship | machine learning, semantic traits, analysis of large data sets, text mining
+| [Anne Thessen](https://profiles.impactstory.org/u/0000-0002-2908-3327) [![ORCID](https://orcid.org/sites/default/files/images/orcid_24x24.png)](https://orcid.org/0000-0002-2908-3327) | Ronin Institute for Independent Scholarship | machine learning, semantic traits, analysis of large data sets, text mining
 | Annika Smith | Florida Museum of Natural History, University of Florida | floral evolution, computable phenotypes, plant ontologies, phylogenies
 | Austin Meier | Oregon State University
 | Ben Redelings | Duke University
@@ -11,7 +11,7 @@
 | [Gaurav Vaidya](http://www.ggvaidya.com/) [![ORCID](https://orcid.org/sites/default/files/images/orcid_24x24.png)](http://orcid.org/0000-0003-0587-0454)| University of Colorado Boulder; Florida Museum of Natural History | [Phyloreferencing](http://www.phyloref.org/), Wikipedia, concept taxonomy, taxonomic checklists
 | [Guanyang Zhang](http://www.somanyinsects.org/) [![ORCID](https://orcid.org/sites/default/files/images/orcid_24x24.png)](https://orcid.org/0000-0003-4389-4270)| Florida Museum of Natural History, University of Florida | Phyloreferencing, insect systematics, bacterial endosymbionts, comparative biology
 | [**Hilmar Lapp**](https://lappland.io/pages/about) [![ORCID](https://orcid.org/sites/default/files/images/orcid_24x24.png)](https://orcid.org/0000-0001-9107-0714) | Duke University | [Phenoscape](http://phenoscape.org), computable semantics for analysis of trait evolution ([SCATE](http://scate.phenoscape.org)), APIs, [RPhenoscape](https://github.com/phenoscape/rphenoscape), [Phyloreferencing](http://phyloref.org), machine reasoning
-| [**István Mikó**](https://deanslab.org/people/istvan-miko-ph-d/) [![ORCID](https://orcid.org/sites/default/files/images/orcid_24x24.png)](https://orcid.org/0000-0003-2938-9075) | Pennsylvania State University | curator of the [Hymenoptera Anatomy Ontology](https://portal.hymao.org/projects/32/public/ontology/), insect morphology, insect taxonomy, phylogenetics, functional genomics, microscopy ["Know your insect"](https://bit.ly/2AGaTOi)
+| [István Mikó](https://deanslab.org/people/istvan-miko-ph-d/) [![ORCID](https://orcid.org/sites/default/files/images/orcid_24x24.png)](https://orcid.org/0000-0003-2938-9075) | Pennsylvania State University | curator of the [Hymenoptera Anatomy Ontology](https://portal.hymao.org/projects/32/public/ontology/), insect morphology, insect taxonomy, phylogenetics, functional genomics, microscopy ["Know your insect"](https://bit.ly/2AGaTOi)
 | Jim Balhoff | RENCI
 | Josef Uyeda | Virginia Tech
 | Julie Baker Phillips | Cumberland University
