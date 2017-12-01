@@ -29,7 +29,7 @@
 | Shameer Khader | Northwell Health
 | Todd Vision | UNC Chapel Hill
 | Wasila Dahdul | U. South Dakota
-| Zhiliang Hu [![ORCID](https://orcid.org/sites/default/files/images/orcid_24x24.png)] (https://orcid.org/0000-0002-6704-7538) | Iowa State University | Developer of Animal QTLdb (https://www.animalgenome.org/QTLdb); Interested in web tools for trait ontology developments, user-end data scrutinizations; Management and hierarchy of traits with modifiers
+| Zhiliang Hu <a href="https://orcid.org/0000-0002-6704-7538" target="orcid.widget" rel="noopener noreferrer" style="vertical-align:top;"><img src="https://orcid.org/sites/default/files/images/orcid_16x16.png" style="width:1em;margin-right:.5em;" alt="ORCID iD icon">orcid.org/0000-0002-6704-7538</a> | Iowa State University | Developer of Animal QTLdb (https://www.animalgenome.org/QTLdb); Interested in web tools for trait ontology developments, user-end data scrutinizations; Management and hierarchy of traits with modifiers
 | [Rebecca Tarvin](https://www.rebeccatarvin.com) [![ORCID](https://orcid.org/sites/default/files/images/orcid_24x24.png)](https://orcid.org/0000-0001-5387-7250) | University of Texas at Austin | evolutionary biology, scicomm, biocomputing
 
 Organizers are in **bold**. [**Melissa Haendel**](http://www.ohsu.edu/xd/education/library/about/staff-directory/melissa-haendel.cfm) [![ORCID](https://orcid.org/sites/default/files/images/orcid_16x16.png)](https://orcid.org/0000-0001-9114-8737) (OHSU) is a co-organizer, but unable to attend in person. 
