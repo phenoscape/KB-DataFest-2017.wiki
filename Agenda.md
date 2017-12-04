@@ -1,9 +1,11 @@
 _This is currently in draft stage and still developing. Input welcome, please use the [issue tracker](https://github.com/phenoscape/KB-DataFest-2017/issues)._
 
 ## Day 1 (Dec 11)
+* 8:30-9am _Arrival and getting set up_
 * 9:00am Welcome
 * 9:15-10:00am Keynote
-* 10-11am Icebreaker
+* 10-10:20am _Coffee Break_
+* 10:20-11am Icebreaker / Intros
 * 11am-12pm [Open Space](https://en.wikipedia.org/wiki/Open_Space_Technology) exercise
 * _12-1pm_ _Lunch_
 * 1-2:30pm Open Space continued
