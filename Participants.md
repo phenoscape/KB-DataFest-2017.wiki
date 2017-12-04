@@ -17,7 +17,7 @@
 | Julie Baker Phillips | Cumberland University
 | Laurel Cooper [![ORCID](https://orcid.org/sites/default/files/images/orcid_24x24.png)](https://orcid.org/0000-0002-6379-8932)| Oregon State University| [Planteome Project](http://planteome.org/), plant ontologies, phenotypes, traits, morphology, data standards
 | [Lorena Endara](http://www.lorenaendara.net) [![ORCID](https://orcid.org/sites/default/files/images/orcid_24x24.png)](https://orcid.org/0000-0003-2834-7412)| Department of Biology - University of Florida | phenotypic traits, character evolution, systematics, phylogenetics, orchids, [flagellate plants](http://flagellateplants.group.ufl.edu/), Natural Language Processing
-| Marjan Sadeghi | Florida State University
+| Marjan Sadeghi | Florida State University | I am interested in Scientific Computing, Phylogenetics, and Neural Networks.
 | Mark Holder | Univ. Kansas
 | Martha Kandziora  [![ORCID](https://orcid.org/sites/default/files/images/orcid_24x24.png)](0000-0002-1197-6207) | UC Merced - School of Natural Science | historical biogeography, phylogenetics, using public databases for evolutionary research |
 | [**Matt Collins**](https://www.acis.ufl.edu/people/mjcollin) | U. Florida & iDigBio, Gainesville | computing infrastructure like Spark, data mining of large datasets, workforce development |
@@ -26,6 +26,7 @@
 | Rebecca Tarvin | University of Texas at Austin
 | [**Scott Chamberlain**](https://scottchamberlain.info) [![ORCID](https://orcid.org/sites/default/files/images/orcid_24x24.png)](https://orcid.org/0000-0003-1444-9135) | [rOpenSci](https://ropensci.org/) | software (esp. R, Python, Ruby), web APIs
 | [Sergei Tarasov](http://sergxf.wixsite.com/dungbeetles) [![ORCID](https://orcid.org/sites/default/files/images/orcid_24x24.png)](https://orcid.org/0000-0001-5237-2330) | Nat. Inst. for Mathematical and Biological Synthesis (NIMBioS), Univ. of Tennessee | integration of ontologies and phylogenetic methods, semantic descriptions, insect systematics
+| Shameer Khader | Northwell Health
 | Todd Vision | UNC Chapel Hill
 | Wasila Dahdul | U. South Dakota
 | <a href="https://www.animalgenome.org">Zhiliang Hu</a> <a href="https://orcid.org/0000-0002-6704-7538" style="vertical-align:top;"><img src="https://orcid.org/sites/default/files/images/orcid_24x24.png"></a> | Iowa State University | Developer of Animal <a href="https://www.animalgenome.org/QTLdb">QTLdb</a> and <a href="https://www.animalgenome.org/CorrDB">CorrDB</a>; Interested in web tools for trait ontology developments, user-end data scrutinizations; and management of trait hierarchies with modifiers.
