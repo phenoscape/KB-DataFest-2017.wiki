@@ -26,7 +26,6 @@
 | Rebecca Tarvin | University of Texas at Austin
 | [**Scott Chamberlain**](https://scottchamberlain.info) [![ORCID](https://orcid.org/sites/default/files/images/orcid_24x24.png)](https://orcid.org/0000-0003-1444-9135) | [rOpenSci](https://ropensci.org/) | software (esp. R, Python, Ruby), web APIs
 | [Sergei Tarasov](http://sergxf.wixsite.com/dungbeetles) [![ORCID](https://orcid.org/sites/default/files/images/orcid_24x24.png)](https://orcid.org/0000-0001-5237-2330) | Nat. Inst. for Mathematical and Biological Synthesis (NIMBioS), Univ. of Tennessee | integration of ontologies and phylogenetic methods, semantic descriptions, insect systematics
-| Shameer Khader | Northwell Health
 | Todd Vision | UNC Chapel Hill
 | Wasila Dahdul | U. South Dakota
 | <a href="https://www.animalgenome.org">Zhiliang Hu</a> <a href="https://orcid.org/0000-0002-6704-7538" style="vertical-align:top;"><img src="https://orcid.org/sites/default/files/images/orcid_24x24.png"></a> | Iowa State University | Developer of Animal <a href="https://www.animalgenome.org/QTLdb">QTLdb</a> and <a href="https://www.animalgenome.org/CorrDB">CorrDB</a>; Interested in web tools for trait ontology developments, user-end data scrutinizations; and management of trait hierarchies with modifiers.
