@@ -7,7 +7,7 @@
 | Ben Redelings | Duke University
 | Claus Weiland | Senckenberg Nature Research Institute
 | [**Emily Jane McTavish**](https://mctavishlab.github.io/) [![ORCID](https://orcid.org/sites/default/files/images/orcid_24x24.png)](https://orcid.org/0000-0001-9766-5727)| UC Merced | phylogenetics using genomic data, automated phylogenetic updating, [Open Tree of Life](https://tree.opentreeoflife.org)
-| Ethan Smith | Biomimicry Institute
+| [Ethan Smith](https://asknature.org) | Biomimicry Institute | Bio-inspired design, innovation, ux, frontend design/development
 | [Gaurav Vaidya](http://www.ggvaidya.com/) [![ORCID](https://orcid.org/sites/default/files/images/orcid_24x24.png)](http://orcid.org/0000-0003-0587-0454)| University of Colorado Boulder; Florida Museum of Natural History | [Phyloreferencing](http://www.phyloref.org/), Wikipedia, concept taxonomy, taxonomic checklists
 | [Guanyang Zhang](http://www.somanyinsects.org/) [![ORCID](https://orcid.org/sites/default/files/images/orcid_24x24.png)](https://orcid.org/0000-0003-4389-4270)| Florida Museum of Natural History, University of Florida | Phyloreferencing, insect systematics, bacterial endosymbionts, comparative biology
 | [**Hilmar Lapp**](https://lappland.io/pages/about) [![ORCID](https://orcid.org/sites/default/files/images/orcid_24x24.png)](https://orcid.org/0000-0001-9107-0714) | Duke University | [Phenoscape](http://phenoscape.org), computable semantics for analysis of trait evolution ([SCATE](http://scate.phenoscape.org)), APIs, [RPhenoscape](https://github.com/phenoscape/rphenoscape), [Phyloreferencing](http://phyloref.org), machine reasoning
