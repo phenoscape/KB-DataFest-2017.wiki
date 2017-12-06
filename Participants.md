@@ -5,7 +5,7 @@
 | Annika Smith | Florida Museum of Natural History, University of Florida | floral evolution, computable phenotypes, plant ontologies, phylogenies
 | Austin Meier | Oregon State University
 | Ben Redelings | Duke University
-| Claus Weiland | Senckenberg Biodiversity and Climate Research Institute (S-BIKF) | [Flora Phenotype Ontology](http://aber-owl.net/ontology/FLOPO/#/), plant trait semantics, machine learning of multi-modal plant data  
+| Claus Weiland [![ORCID](https://orcid.org/sites/default/files/images/orcid_24x24.png)](https://orcid.org/0000-0003-0351-6523)| Senckenberg Biodiversity and Climate Research Institute (S-BIKF) | [Flora Phenotype Ontology](http://aber-owl.net/ontology/FLOPO/#/), plant trait semantics, machine learning of multi-modal plant data  
 | [**Emily Jane McTavish**](https://mctavishlab.github.io/) [![ORCID](https://orcid.org/sites/default/files/images/orcid_24x24.png)](https://orcid.org/0000-0001-9766-5727)| UC Merced | phylogenetics using genomic data, automated phylogenetic updating, [Open Tree of Life](https://tree.opentreeoflife.org)
 | [Ethan Smith](https://asknature.org) | [Biomimicry Institute](https://biomimicry.org) | Bio-inspired design, innovation, ux, frontend design/development
 | [Gaurav Vaidya](http://www.ggvaidya.com/) [![ORCID](https://orcid.org/sites/default/files/images/orcid_24x24.png)](http://orcid.org/0000-0003-0587-0454)| University of Colorado Boulder; Florida Museum of Natural History | [Phyloreferencing](http://www.phyloref.org/), Wikipedia, concept taxonomy, taxonomic checklists
