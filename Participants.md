@@ -23,7 +23,6 @@
 | [**Matt Collins**](https://www.acis.ufl.edu/people/mjcollin) | U. Florida & iDigBio, Gainesville | computing infrastructure like Spark, data mining of large datasets, workforce development |
 | Matt Yoder | University of Illinois, INHS
 | Pasan Fernando | Department of Biology, University of South Dakota
-| Rebecca Tarvin | University of Texas at Austin
 | [**Scott Chamberlain**](https://scottchamberlain.info) [![ORCID](https://orcid.org/sites/default/files/images/orcid_24x24.png)](https://orcid.org/0000-0003-1444-9135) | [rOpenSci](https://ropensci.org/) | software (esp. R, Python, Ruby), web APIs
 | [Sergei Tarasov](http://sergxf.wixsite.com/dungbeetles) [![ORCID](https://orcid.org/sites/default/files/images/orcid_24x24.png)](https://orcid.org/0000-0001-5237-2330) | Nat. Inst. for Mathematical and Biological Synthesis (NIMBioS), Univ. of Tennessee | integration of ontologies and phylogenetic methods, semantic descriptions, insect systematics
 | Shameer Khader | Northwell Health
