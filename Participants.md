@@ -21,7 +21,7 @@
 | Mark Holder | |Univ. Kansas
 | Martha Kandziora  [![ORCID](https://orcid.org/sites/default/files/images/orcid_24x24.png)](0000-0002-1197-6207)| | UC Merced - School of Natural Science | historical biogeography, phylogenetics, using public databases for evolutionary research |
 | [**Matt Collins**](https://www.acis.ufl.edu/people/mjcollin) | |U. Florida & iDigBio, Gainesville | computing infrastructure like Spark, data mining of large datasets, workforce development |
-| Matt Yoder | |University of Illinois, INHS
+| Matt Yoder |mjy|University of Illinois, INHS
 | Pasan Fernando| | Department of Biology, University of South Dakota
 | [**Scott Chamberlain**](https://scottchamberlain.info) [![ORCID](https://orcid.org/sites/default/files/images/orcid_24x24.png)](https://orcid.org/0000-0003-1444-9135)|sckott| [rOpenSci](https://ropensci.org/) | software (esp. R, Python, Ruby), web APIs
 | [Sergei Tarasov](http://sergxf.wixsite.com/dungbeetles) [![ORCID](https://orcid.org/sites/default/files/images/orcid_24x24.png)](https://orcid.org/0000-0001-5237-2330) || Nat. Inst. for Mathematical and Biological Synthesis (NIMBioS), Univ. of Tennessee | integration of ontologies and phylogenetic methods, semantic descriptions, insect systematics
