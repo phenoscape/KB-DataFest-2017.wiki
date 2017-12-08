@@ -15,10 +15,10 @@ _This is currently in draft stage and still developing. Input welcome, please us
 
 Evening: Group dinner.
 
-## Days 2-3 (Dec 8-9)
+## Days 2-3 (Dec 12-13)
 * 9:00am Morning Standup: Accomplishments and challenges of the previous day, goals for this day
 
-## Day 4 (Dec 10)
+## Day 4 (Dec 14)
 * 9:00am Morning Standup: Accomplishments and challenges of the previous day, goals for this day
 * 1:00pm Report out from subgroups on accomplishments, challenges, follow-up plans
 * 2:30pm Wrap up
