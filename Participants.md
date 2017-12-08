@@ -4,7 +4,7 @@
 | [Anne Thessen](https://profiles.impactstory.org/u/0000-0002-2908-3327) [![ORCID](https://orcid.org/sites/default/files/images/orcid_24x24.png)](https://orcid.org/0000-0002-2908-3327)| | Ronin Institute for Independent Scholarship | machine learning, semantic traits, analysis of large data sets, text mining
 | Annika Smith| | Florida Museum of Natural History, University of Florida | floral evolution, computable phenotypes, plant ontologies, phylogenies
 | Austin Meier| | Oregon State University
-| Ben Redelings| | Duke University
+| Ben Redelings|bredelings | Duke University
 | Claus Weiland [![ORCID](https://orcid.org/sites/default/files/images/orcid_24x24.png)](https://orcid.org/0000-0003-0351-6523)| |Senckenberg Biodiversity and Climate Research Institute (S-BIKF) | [Flora Phenotype Ontology](http://aber-owl.net/ontology/FLOPO/#/), plant trait semantics, machine learning of multi-modal plant data  
 |[**Emily Jane McTavish**](https://mctavishlab.github.io/) [![ORCID](https://orcid.org/sites/default/files/images/orcid_24x24.png)](https://orcid.org/0000-0001-9766-5727)||UC Merced | phylogenetics using genomic data, automated phylogenetic updating, [Open Tree of Life](https://tree.opentreeoflife.org)
 | [Ethan Smith](https://asknature.org)| | [Biomimicry Institute](https://biomimicry.org) | Bio-inspired design, innovation, ux, frontend design/development
