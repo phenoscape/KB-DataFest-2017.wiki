@@ -17,7 +17,7 @@
 | Julie Baker Phillips| | Cumberland University | using public data repositories to address research questions in evolutionary medicine, interested in creating teaching modules primarily for use in undergraduate classrooms
 | Laurel Cooper [![ORCID](https://orcid.org/sites/default/files/images/orcid_24x24.png)](https://orcid.org/0000-0002-6379-8932)|cooperl09|Oregon State University| [Planteome Project](http://planteome.org/), plant ontologies, phenotypes, traits, morphology, data standards
 | [Lorena Endara](http://www.lorenaendara.net) [![ORCID](https://orcid.org/sites/default/files/images/orcid_24x24.png)](https://orcid.org/0000-0003-2834-7412)|clendara| Department of Biology - University of Florida | phenotypic traits, character evolution, systematics, phylogenetics, orchids, [flagellate plants](http://flagellateplants.group.ufl.edu/), Natural Language Processing
-| Marjan Sadeghi || Florida State University | I am interested in Scientific Computing, Phylogenetics, and Neural Networks.
+| Marjan Sadeghi |MarjanSadeghi8| Florida State University | I am interested in Scientific Computing, Phylogenetics, and Neural Networks.
 | Mark Holder | |Univ. Kansas
 | Martha Kandziora  [![ORCID](https://orcid.org/sites/default/files/images/orcid_24x24.png)](0000-0002-1197-6207)| blubbundbla | UC Merced - School of Natural Science | historical biogeography, phylogenetics, using public databases for evolutionary research |
 | [**Matt Collins**](https://www.acis.ufl.edu/people/mjcollin) | |U. Florida & iDigBio, Gainesville | computing infrastructure like Spark, data mining of large datasets, workforce development |
