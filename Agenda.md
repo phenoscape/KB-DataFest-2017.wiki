@@ -1,22 +1,28 @@
 _This is currently in draft stage and still developing. Input welcome, please use the [issue tracker](https://github.com/phenoscape/KB-DataFest-2017/issues)._
 
 ## Day 1 (Dec 11)
-* 8:30-9am _Arrival and getting set up_
-* 9:00am Welcome
-* 9:15-10:00am Keynote
-* 10-10:20am _Coffee Break_
-* 10:20-11am Icebreaker / Intros
-* 11am-12pm [Open Space](https://en.wikipedia.org/wiki/Open_Space_Technology) exercise
-* _12-1pm_ _Lunch_
-* 1-2:30pm Open Space continued
-* _2:30pm_ _Coffee break_
-* 3-5pm Subgroup planning time
-* 5-5:30 Regroup, boot camp ideas?
+
+| Time | Activity | Lead |
+|------|----------|------|
+| 8:30am | _Arrival and getting set up_
+| 9:00 | Welcome (Lapp, Wray) | Hilmar
+| 9:15 | Keynote: **Paula Mabee** (U. South Dakota & NSF)
+| 10:00 | _Coffee Break_
+| 10:20 | Icebreaker & Intros | Emily
+| 11:00 | [Open Space](https://en.wikipedia.org/wiki/Open_Space_Technology) exercise, part 1
+| 12:00pm | _Lunch_
+| 1:00 | Open Space, part 2
+| 2:30 | _Coffee break_
+| 3:00 | Bootcamps, intra-subgroup planning
+| 5:00 | Regroup, remaining boot camps
 
 Evening: Group dinner.
 
 ## Days 2-3 (Dec 12-13)
 * 9:00am Morning Standup: Accomplishments and challenges of the previous day, goals for this day
+* 9:30am - 5.30pm: Work in subgroups
+
+_Each subgroup to coordinate coffee and lunch breaks._
 
 ## Day 4 (Dec 14)
 * 9:00am Morning Standup: Accomplishments and challenges of the previous day, goals for this day
