@@ -11,7 +11,7 @@ _This is currently in draft stage and still developing. Input welcome, please us
 | 10:20 | Icebreaker & Intros | Emily
 | 11:00 | [Open Space](https://en.wikipedia.org/wiki/Open_Space_Technology) exercise, part 1
 | 12:00pm | _Lunch_
-| 1:00 | Open Space, part 2
+| 1:00 | Open Space, part 2 | Hilmar
 | 2:30 | _Coffee break_
 | 3:00 | Bootcamps, intra-subgroup planning
 | 5:00 | Regroup, remaining boot camps
