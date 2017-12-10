@@ -4,7 +4,7 @@
 | [Anne Thessen](https://profiles.impactstory.org/u/0000-0002-2908-3327) [![ORCID](https://orcid.org/sites/default/files/images/orcid_24x24.png)](https://orcid.org/0000-0002-2908-3327)| | Ronin Institute for Independent Scholarship | machine learning, semantic traits, analysis of large data sets, text mining
 | Annika Smith| | Florida Museum of Natural History, University of Florida | floral evolution, computable phenotypes, plant ontologies, phylogenies
 | Austin Meier [![ORCID](https://orcid.org/sites/default/files/images/orcid_24x24.png)](https://orcid.org/0000-0001-6996-0040)|austinmeier| Oregon State University | Remote sensing, IoT, automated phenotyping, image analysis, ontologies and data standards.
-| Ben Redelings|bredelings | Duke University
+| Ben Redelings|bredelings | Duke University | [OpenTree](http://opentreeoflife.org)
 | [Claus Weiland](http://www.bik-f.de/root/index.php?page_id=757) [![ORCID](https://orcid.org/sites/default/files/images/orcid_24x24.png)](https://orcid.org/0000-0003-0351-6523)|cp-weiland|Senckenberg Biodiversity and Climate Research Institute (S-BIKF) | [Flora Phenotype Ontology](http://aber-owl.net/ontology/FLOPO/#/), plant trait semantics, machine learning of multi-modal plant data  
 |[**Emily Jane McTavish**](https://mctavishlab.github.io/) [![ORCID](https://orcid.org/sites/default/files/images/orcid_24x24.png)](https://orcid.org/0000-0001-9766-5727)|snacktavish|UC Merced | phylogenetics using genomic data, automated phylogenetic updating, [Open Tree of Life](https://tree.opentreeoflife.org)
 | [Ethan Smith](https://asknature.org)| ethansmith | [Biomimicry Institute](https://biomimicry.org) | Bio-inspired design, innovation, ux, frontend design/development
@@ -18,7 +18,7 @@
 | Laurel Cooper [![ORCID](https://orcid.org/sites/default/files/images/orcid_24x24.png)](https://orcid.org/0000-0002-6379-8932)|cooperl09|Oregon State University| [Planteome Project](http://planteome.org/), plant ontologies, phenotypes, traits, morphology, data standards
 | [Lorena Endara](http://www.lorenaendara.net) [![ORCID](https://orcid.org/sites/default/files/images/orcid_24x24.png)](https://orcid.org/0000-0003-2834-7412)|clendara| Department of Biology - University of Florida | phenotypic traits, character evolution, systematics, phylogenetics, orchids, [flagellate plants](http://flagellateplants.group.ufl.edu/), Natural Language Processing
 | Marjan Sadeghi |MarjanSadeghi8| Florida State University | I am interested in Scientific Computing, Phylogenetics, and Neural Networks.
-| Mark Holder | |Univ. Kansas
+| Mark Holder | |Univ. Kansas | [OpenTree](http://opentreeoflife.org)
 | Martha Kandziora  [![ORCID](https://orcid.org/sites/default/files/images/orcid_24x24.png)](0000-0002-1197-6207)| blubbundbla | UC Merced - School of Natural Science | historical biogeography, phylogenetics, using public databases for evolutionary research |
 | [**Matt Collins**](https://www.acis.ufl.edu/people/mjcollin) | |U. Florida & iDigBio, Gainesville | computing infrastructure like Spark, data mining of large datasets, workforce development |
 | Matt Yoder [![ORCID](https://orcid.org/sites/default/files/images/orcid_24x24.png)](https://orcid.org/0000-0002-5640-5491) |mjy| University of Illinois, INHS, [Species File Group](https://github.com/SpeciesFileGroup) | Biodiversity informatics.  [Anatomy ontologies](http://portal.hymao.org).  [TaxonWorks](http://taxonworks.org). [Github](https://github.com/mjy). [Twitter](https://twitter.com/mjyoder).  Hymenoptera systematics. |
