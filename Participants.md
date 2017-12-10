@@ -1,7 +1,7 @@
 
 | Name |GitHub ID |Institution |Interests & Skills |
 |------|--------|-----|-------------------|
-| [Anne Thessen](https://profiles.impactstory.org/u/0000-0002-2908-3327) [![ORCID](https://orcid.org/sites/default/files/images/orcid_24x24.png)](https://orcid.org/0000-0002-2908-3327)| | Ronin Institute for Independent Scholarship | machine learning, semantic traits, analysis of large data sets, text mining
+| [Anne Thessen](https://profiles.impactstory.org/u/0000-0002-2908-3327) [![ORCID](https://orcid.org/sites/default/files/images/orcid_24x24.png)](https://orcid.org/0000-0002-2908-3327)| diatomsRcool | Ronin Institute for Independent Scholarship | machine learning, semantic traits, analysis of large data sets, text mining
 | Annika Smith| | Florida Museum of Natural History, University of Florida | floral evolution, computable phenotypes, plant ontologies, phylogenies
 | Austin Meier [![ORCID](https://orcid.org/sites/default/files/images/orcid_24x24.png)](https://orcid.org/0000-0001-6996-0040)|austinmeier| Oregon State University | Remote sensing, IoT, automated phenotyping, image analysis, ontologies and data standards.
 | Ben Redelings|bredelings | Duke University | [OpenTree](http://opentreeoflife.org)
