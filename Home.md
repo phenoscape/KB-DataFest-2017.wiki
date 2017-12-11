@@ -6,6 +6,7 @@
 ### Workshop
 * [Agenda](Agenda)
 * [Participants](Participants)
+* [Subgroups](Subgroups)
 * [Code of Conduct](Code-of-Conduct)
 
 ### Resources
