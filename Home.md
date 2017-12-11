@@ -12,3 +12,4 @@
 ### Resources
 * [About the Phenoscape Knowledgebase](About-the-KB) (KB)
 * [Learning about the KB](Learning-about-the-KB)
+* Data curation with Phenex (Screencasts): (https://www.youtube.com/channel/UCEJqJ6r00D5W61tv1K4xDvA)
