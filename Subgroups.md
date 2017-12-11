@@ -16,6 +16,8 @@
 * Ideas for questions they could ask?
 
 ## Group 3: Harnessing Phenoscape infrastructure for other groups
+
+### Notes from pitch and ensuing discussion
 * Make a "Plant Phenoscape Lite"
 * How do you move from a model organism like Rhabadopsis, what is the actual process that gets something that can integrate with Phenoscape?
 * What is the process of semnatic annotation?
@@ -27,6 +29,22 @@
 * Research questions?
    * Identifying and studying trait evolution?
 * Images would be awesome!
+
+### Goals
+* Stand up a "Plant Phenoscape Lite"
+* Explore and document how you move from a set of inputs through a processing pipeline to a functioning KB in a reproducible manner:
+    - model organism data such as _Arabidopsis_
+    - evolutionary data from the order of _Brassicales_ and floral anatomy as a starting point of focus
+    - specimen identifiers to link to iDigBio
+    - images?
+* Walk through the process of semantic annotation
+* Paper describing process and outcomes
+* Research questions:
+    - Identifying and studying trait evolution
+
+### Outcomes
+
+* [Google Doc with notes, plans, etc](https://docs.google.com/document/d/1FVGWsqo6_AVWQ53Y05cULnprN1kLcbcGtpBdJnhUowk/edit?ts=5a2ef1b2)
 
 ## Group 4: NeXML to JSON-LD Conversion
 * https://hackmd.io/CwdgZghhxgjAtMAxgIxIgHATgKzwziAAzwBsAJkQEwixICmRERSQA===#
