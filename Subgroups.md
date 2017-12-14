@@ -10,8 +10,6 @@ Please edit or merge with your group information: https://hackmd.io/MYEwrAzBDsBm
 
 ## Group 2: Integrating Museum Specimen Data with Phenoscape
 
-[Group page](https://github.com/phenoscape/KB-DataFest-2017-linking-data/wiki
-) with code, notes and datasets 
 
 ### Notes from initial pitch
 * Can definitely map ~200 specimens in Phenoscape to iDigBio
@@ -23,6 +21,12 @@ Please edit or merge with your group information: https://hackmd.io/MYEwrAzBDsBm
 * Selfish reason: museums specimen to phylogenies via phenotypes
 * Open Tree of Life uses GBIF Backbone Taxonomy, so that should be easy to link with iDigBio
 * Ideas for questions they could ask?
+
+## Outcomes
+
+[Group page](https://github.com/phenoscape/KB-DataFest-2017-linking-data/wiki
+) with code, notes, and datasets 
+
 
 ## Group 3: Harnessing Phenoscape infrastructure for other groups
 
