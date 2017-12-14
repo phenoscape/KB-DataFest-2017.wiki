@@ -4,7 +4,12 @@
    * Talk to the ENVO people
 * Deliverable: See if we can automatically make a phenopacket
 
-## Group 2: Integrating into Phenoscape of Museum Specimen Data
+## Group 2: Integrating Museum Specimen Data with Phenoscape
+
+[Group page](https://github.com/phenoscape/KB-DataFest-2017-linking-data/wiki
+) with code, notes and datasets 
+
+### Notes from initial pitch
 * Can definitely map ~200 specimens in Phenoscape to iDigBio
 * But linking taxonomy is difficult, but there will be a lot of overlap
 * Look at how morphology maps onto a global map
