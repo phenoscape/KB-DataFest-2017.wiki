@@ -1,3 +1,7 @@
+## Wrapup Notes
+
+Please edit or merge with your group information: https://hackmd.io/MYEwrAzBDsBmCcBaAHAJggNkQFlfAhivGFrMAKb4AMAjLLCBsuUA
+
 ## Group 1: Environments! And Phenopackets
 * What traits are unique to organisms that live in low-light environments?
 * Deliverable: Best practices for representing phenopackets, try to add it to ENVO
