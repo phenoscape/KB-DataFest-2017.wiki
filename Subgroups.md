@@ -22,7 +22,7 @@ Please edit or merge with your group information: https://hackmd.io/MYEwrAzBDsBm
 * Open Tree of Life uses GBIF Backbone Taxonomy, so that should be easy to link with iDigBio
 * Ideas for questions they could ask?
 
-## Outcomes
+### Outcomes
 
 [Group page](https://github.com/phenoscape/KB-DataFest-2017-linking-data/wiki
 ) with code, notes, and datasets 
